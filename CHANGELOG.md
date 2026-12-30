@@ -1,6 +1,6 @@
 # Değişiklikler
 
-## 0.1.0 — Henüz yayımlanmadı
+## 0.1.0 — 2026-12-30
 
 - Windows’ta tıklamaları geçiren Navlun AI rozeti ve saydam çerçeve.
 - Dinliyor, Düşünüyor ve Konuşuyor durumları için yerel algılama.
